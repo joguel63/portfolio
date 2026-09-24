@@ -19,5 +19,26 @@
         "url": "https://github.com/joguel63/celestial-store-demo"
       }
     }
+  },
+  {
+    "id": "pokemon-app",
+    "title": "Pokémon App",
+    "summary": "Pokédex web responsive desarrollada con Vue 3 y TypeScript. Incluye catálogo paginado, búsqueda por nombre, filtros por tipo, favoritos persistentes y fichas detalladas enlazables.",
+    "year": "2026",
+    "role": "Frontend Developer",
+    "stack": ["Vue 3", "TypeScript", "Vite", "Pinia", "Vue Router", "Vitest"],
+    "featured": false,
+    "image": "/images/projects/pokemon-app.png",
+    "imageAlt": "Captura de la Pokédex de Pokémon App con catálogo, búsqueda y tarjetas de Pokémon",
+    "links": {
+      "demo": {
+        "label": "Demo",
+        "url": "https://www.miguelmunoz.dev/pokemon-app/"
+      },
+      "repo": {
+        "label": "Código",
+        "url": "https://github.com/joguel63/pokemon-app"
+      }
+    }
   }
 ]

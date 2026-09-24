@@ -198,6 +198,16 @@
   line-height: 1.36;
 }
 
+.project-card__stack {
+  gap: 0.35rem;
+}
+
+.project-card__stack-tag {
+  min-height: 1.5rem;
+  padding: 0.15rem 0.5rem;
+  font-size: 0.625rem;
+}
+
 .project-card__eyebrow,
 .projects__sublabel {
   font-size: 0.74rem;
@@ -357,6 +367,16 @@
   .project-card__summary--support {
     font-size: 0.875rem;
     line-height: 1.42;
+  }
+
+  .project-card__stack {
+    gap: 0.25rem;
+  }
+
+  .project-card__stack-tag {
+    min-height: 1.35rem;
+    padding: 0.1rem 0.4rem;
+    font-size: 0.5625rem;
   }
 
   .project-card__eyebrow,

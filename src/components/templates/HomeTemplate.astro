@@ -29,6 +29,7 @@ const { page, site } = Astro.props as Props;
   <AboutSection about={page.about} />
   <StackSection title={page.stack.title} intro={page.stack.intro} items={page.stack.items} />
   <ProjectsSection
+    locale={page.locale}
     title={page.projects.title}
     intro={page.projects.intro}
     sublabel={page.projects.sublabel}

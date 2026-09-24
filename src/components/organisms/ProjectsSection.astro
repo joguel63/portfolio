@@ -1,18 +1,21 @@
 ---
+import type { AppLocale } from '../../lib/i18n/config';
 import type { ProjectItemContent } from '../../lib/content/types/content';
 
+import Badge from '../atoms/Badge.astro';
 import Heading from '../atoms/Heading.astro';
 import StitchIcon from '../atoms/StitchIcon.astro';
 import Text from '../atoms/Text.astro';
 
 interface Props {
+  locale: AppLocale;
   title: string;
   intro: string;
   sublabel?: string;
   items: ProjectItemContent[];
 }
 
-const { title, intro, items } = Astro.props as Props;
+const { locale, title, intro, items } = Astro.props as Props;
 
 const featuredProject = items.find((item) => item.featured) ?? items[0];
 const supportingProjects = items.filter((item) => item.id !== featuredProject?.id).slice(0, 2);
@@ -101,6 +104,15 @@ function getPrimaryLink(project: ProjectItemContent) {
                   <div class="project-card__body project-card__body--support">
                     <Heading as="h3" size="md" className="project-card__title project-card__title--support">{project.title}</Heading>
                     <Text className="project-card__summary project-card__summary--support">{project.summary}</Text>
+                    <div
+                      class="cluster stack-card__tags project-card__stack"
+                      role="group"
+                      aria-label={locale === 'en' ? 'Technology stack' : 'Tecnologías utilizadas'}
+                    >
+                      {project.stack.map((technology) => (
+                        <Badge className="stack-card__tag project-card__stack-tag">{technology}</Badge>
+                      ))}
+                    </div>
                   </div>
                 </article>
               </a>
