@@ -40,5 +40,22 @@
         "url": "https://github.com/joguel63/pokemon-app"
       }
     }
+  },
+  {
+    "id": "what-you-dont-see",
+    "title": "What You Don't See",
+    "summary": "An interactive 3D story you scroll through: from Earth seen from space to Giza, the Taj Mahal, the Great Wall, Iguazú and the northern lights. Built with Three.js and Blender, with AI assistance, in Spanish and English, with sound. It loads in parts and adjusts its sharpness to stay smooth on phones too.",
+    "year": "2026",
+    "role": "Frontend Developer",
+    "stack": ["Three.js", "TypeScript", "WebGL", "Blender", "Vite", "Playwright"],
+    "featured": false,
+    "image": "/images/projects/what-you-dont-see.en.webp",
+    "imageAlt": "Earth at night with the sun rising behind it and the title What You Don't See among the stars",
+    "links": {
+      "demo": {
+        "label": "Demo",
+        "url": "https://www.miguelmunoz.dev/what-you-dont-see/en/"
+      }
+    }
   }
 ]

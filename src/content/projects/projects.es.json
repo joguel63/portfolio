@@ -40,5 +40,22 @@
         "url": "https://github.com/joguel63/pokemon-app"
       }
     }
+  },
+  {
+    "id": "what-you-dont-see",
+    "title": "Lo que no se ve",
+    "summary": "Historia interactiva en 3D que avanza al deslizar: de la Tierra vista desde el espacio a Guiza, el Taj Mahal, la Gran Muralla, Iguazú y la aurora boreal. Construida con Three.js y Blender, con ayuda de IA, en español e inglés y con sonido. Carga por partes y ajusta la nitidez para ir fluida también en celular.",
+    "year": "2026",
+    "role": "Frontend Developer",
+    "stack": ["Three.js", "TypeScript", "WebGL", "Blender", "Vite", "Playwright"],
+    "featured": false,
+    "image": "/images/projects/what-you-dont-see.es.webp",
+    "imageAlt": "La Tierra de noche con el sol asomando detrás y el título Lo que no se ve entre las estrellas",
+    "links": {
+      "demo": {
+        "label": "Demo",
+        "url": "https://www.miguelmunoz.dev/what-you-dont-see/es/"
+      }
+    }
   }
 ]
